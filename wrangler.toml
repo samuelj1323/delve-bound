@@ -1,0 +1,20 @@
+name = "delve-bound"
+main = "worker/src/index.ts"
+compatibility_date = "2025-09-01"
+
+workers_dev = true
+
+[[d1_databases]]
+binding = "DB"
+database_name = "delve-bound-db"
+
+# Create remotely with: wrangler d1 create delve-bound-db
+# Then paste the UUID below for production deploy:
+database_id = "00000000-0000-0000-0000-000000000001"
+
+[assets]
+directory = "./dist"
+binding = "ASSETS"
+
+[vars]
+APP_VERSION = "0.0.1"

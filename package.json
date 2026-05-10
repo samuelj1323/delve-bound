@@ -1,0 +1,35 @@
+{
+  "name": "delve-bound",
+  "private": true,
+  "version": "0.0.1",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "deploy": "wrangler deploy",
+    "cf:dev": "wrangler dev",
+    "check": "tsc -b --noEmit",
+    "migrate:local": "wrangler d1 migrations apply delve-bound-db --local"
+  },
+  "dependencies": {
+    "@tanstack/react-router": "^1.139.13",
+    "hono": "^4.7.13",
+    "react": "^19.2.3",
+    "react-dom": "^19.2.3"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^4.20250525.0",
+    "@types/node": "^22.15.30",
+    "@tailwindcss/vite": "^4.1.18",
+    "@tanstack/router-devtools": "^1.139.13",
+    "@tanstack/router-vite-plugin": "^1.139.13",
+    "@types/react": "^19.2.7",
+    "@types/react-dom": "^19.2.3",
+    "@vitejs/plugin-react": "^5.1.2",
+    "tailwindcss": "^4.1.18",
+    "typescript": "~5.9.3",
+    "vite": "^7.3.1",
+    "wrangler": "^4.62.6"
+  }
+}

@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32" role="img" aria-label="Delve Bound mark">
+  <rect width="32" height="32" rx="6" fill="#0f1117" stroke="#39c6cf" stroke-width="2" />
+  <path d="M9 22V10h5.2c3.1 0 5.2 1.7 5.2 4.3 0 2.5-2.1 4.1-5.1 4.1H12.4V22H9zm3.4-6.2h1.5c1.4 0 2.2-.7 2.2-1.9 0-1.2-.8-2-2.2-2h-1.5v3.9z" fill="#e6edf3" />
+</svg>
